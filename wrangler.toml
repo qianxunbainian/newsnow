@@ -1,0 +1,8 @@
+name = "newsnow"
+compatibility_date = "2024-10-16"
+compatibility_flags = ["nodejs_compat"]
+main = "dist/output/public/_worker.js"
+
+[assets]
+directory = "dist/output/public"
+binding = "ASSETS"
